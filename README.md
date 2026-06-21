@@ -114,7 +114,7 @@ com.example.fitnesstracker
 ### Run
 1. Clone the repo:
    ```bash
-   git clone https://github.com/<your-username>/fitness-tracker.git
+   git clone https://github.com/Abdalsamee/fitness-tracker.git
    ```
 2. Open the project in Android Studio and let Gradle sync.
 3. Run on a physical device.
